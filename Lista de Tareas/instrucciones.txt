@@ -1,0 +1,13 @@
+Lista de Tareas
+
+Aplicación sencilla de lista de tareas desarrollada con HTML, CSS y JavaScript.
+
+Funcionalidades
+- Agregar tareas
+- Marcar tareas como completadas
+- Eliminar tareas
+- Guardado en localStorage
+
+Uso
+1. Clona el repositorio
+2. Abre `index.html` en tu navegador
